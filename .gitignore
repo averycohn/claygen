@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Output data (large binary files)
+output/
+*.parquet
+*.npy
+*.tif
+*.geotiff
+
+# Model checkpoints (very large)
+*.ckpt
+*.pt
+*.pth
+
+# Logs
+*.log
+nohup.out
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.swp
